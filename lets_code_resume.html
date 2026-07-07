@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LETS CODE — Resume</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #ffffff;
+    font-family: "Times New Roman", Times, Georgia, serif;
+    color: #000000;
+    display: flex;
+    justify-content: center;
+  }
+
+  .page {
+    width: 794px;
+    min-height: 1123px;
+    background: #ffffff;
+    padding: 44px 54px 40px 54px;
+  }
+
+  /* ---------- Header ---------- */
+  .name {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    line-height: 1.1;
+  }
+  .contact {
+    text-align: center;
+    font-size: 12.5px;
+    margin-top: 8px;
+    letter-spacing: 0.3px;
+  }
+
+  /* ---------- Section headings ---------- */
+  .section {
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1.6px solid #000000;
+    padding-bottom: 3px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+  }
+
+  /* ---------- Entry rows ---------- */
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  .row.tight { margin-top: 1px; }
+
+  .left-bold   { font-weight: 700; }
+  .left-italic { font-style: italic; }
+  .right       { font-weight: 400; white-space: nowrap; }
+
+  /* ---------- Bullets ---------- */
+  ul {
+    list-style: none;
+    margin: 4px 0 0 0;
+  }
+  li {
+    position: relative;
+    font-size: 13px;
+    line-height: 1.35;
+    padding-left: 16px;
+    margin-top: 3px;
+  }
+  li::before {
+    content: "•";
+    position: absolute;
+    left: 2px;
+    top: -1px;
+    font-size: 13px;
+  }
+
+  .stack { font-style: italic; font-weight: 400; }
+</style>
+</head>
+<body>
+  <div class="page" data-document-role="page" data-label="Resume">
+
+    <!-- ============ HEADER ============ -->
+    <div class="name">LETS CODE</div>
+    <div class="contact">letscode@lets-code.co.in &nbsp;•&nbsp; LinkedIn &nbsp;•&nbsp; GitHub &nbsp;•&nbsp; Portfolio &nbsp;•&nbsp; LeetCode &nbsp;•&nbsp; CodeChef</div>
+
+    <!-- ============ PROFESSIONAL EXPERIENCE ============ -->
+    <div class="section">Professional Experience</div>
+
+    <div class="row"><span class="left-bold">LETS CODE</span><span class="right">New Delhi, India</span></div>
+    <div class="row tight"><span class="left-bold">Software Engineer</span><span class="right">Jul 2024 – Present</span></div>
+    <ul>
+      <li>Built placement prep platform serving 50K+ students with DSA roadmaps, mock tests, and AI-powered resume tools.</li>
+      <li>Designed Node.js APIs handling 20K+ requests/day with 99.9% uptime using MongoDB and Redis caching.</li>
+      <li>Developed AI Resume Optimizer, Cover Letter Generator, and Job Finder — cutting application time by 60%.</li>
+    </ul>
+
+    <div class="row"><span class="left-bold">LETS CODE</span><span class="right">New Delhi, India</span></div>
+    <div class="row tight"><span class="left-bold">Software Engineering Intern</span><span class="right">Jan 2024 – Jun 2024</span></div>
+    <ul>
+      <li>Built PYQ pages and interview experience modules, increasing organic traffic by 35%.</li>
+      <li>Integrated Clerk auth and built user dashboard with profile, bookmarks, and progress tracking.</li>
+    </ul>
+
+    <!-- ============ EDUCATION ============ -->
+    <div class="section">Education</div>
+
+    <div class="row"><span class="left-bold">ABC UNIVERSITY</span><span class="right"></span></div>
+    <div class="row tight"><span class="left-italic">B.Tech — Computer Science &amp; Engineering</span><span class="right">2020 – 2024</span></div>
+    <ul>
+      <li>GPA / Grade: 8.6 CGPA</li>
+    </ul>
+
+    <div class="row"><span class="left-bold">XYZ SENIOR SECONDARY SCHOOL</span><span class="right"></span></div>
+    <div class="row tight"><span class="left-italic">Class XII — CBSE</span><span class="right">2020</span></div>
+    <ul>
+      <li>GPA / Grade: 94.2%</li>
+    </ul>
+
+    <!-- ============ PROJECTS ============ -->
+    <div class="section">Projects</div>
+
+    <div class="row"><span class="left-bold">LETS CODE — PLACEMENT PREP PLATFORM</span><span class="right stack">Next.js, TypeScript, MongoDB, Clerk, Tailwind CSS</span></div>
+    <ul>
+      <li>Full-stack platform with 500+ PYQs, AI resume studio, mock tests, job board, and interview experiences.</li>
+    </ul>
+
+    <div class="row"><span class="left-bold">AI RESUME STUDIO</span><span class="right stack">Next.js, Claude API, jsPDF, MongoDB</span></div>
+    <ul>
+      <li>ATS resume analyser that scores, edits inline, runs AI rewrites, and exports as PDF or DOCX.</li>
+    </ul>
+
+    <!-- ============ ADDITIONAL INFORMATION ============ -->
+    <div class="section">Additional Information</div>
+    <ul>
+      <li>Coursework: Data Structures and Algorithms, Object Oriented Programming, Web Development, Database Management System, Operating System</li>
+      <li>Languages: C/C++, Java, JavaScript, TypeScript, Python, SQL</li>
+      <li>Technologies: React, Next.js, Node.js, Express, MongoDB, PostgreSQL, Redis, AWS, Docker, Git</li>
+      <li>Soft Skills: Leadership, Teamwork, Time Management, Problem Solving</li>
+      <li>Smart India Hackathon 2023 Finalist — Top 50 teams nationally.</li>
+      <li>AWS Cloud Practitioner Certified (2024).</li>
+      <li>Solved 600+ problems on LeetCode — Max Rating 1920.</li>
+      <li>Winner — college-level Code Sprint 2023.</li>
+    </ul>
+
+  </div>
+</body>
+</html>
